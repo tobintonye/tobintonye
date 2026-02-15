@@ -1,6 +1,6 @@
 # Hi, I'm Tonye 👋
 
-I'm a **Backend Developer** who builds real-world systems using **Django** and **Spring Boot**.
+I'm a **Backend Developer** who builds real-world systems using **Python** and **Java**.
 
 ---
 
